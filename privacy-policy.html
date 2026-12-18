@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바이크노트 개인정보처리방침 | BikeNote Privacy Policy</title>
+<meta name="description" content="바이크노트(BikeNote) 안드로이드 앱 공식 개인정보처리방침 (한국어 · English)">
+<meta name="robots" content="index, follow">
+<!--
+  바이크노트(BikeNote) 개인정보처리방침 — 단일 파일(self-contained) 웹 페이지
+  · 외부 CSS/JS/폰트 없이 이 파일 하나만 업로드하면 바로 공개할 수 있습니다. (예: GitHub Pages 루트의 index.html)
+  · 구글 플레이 콘솔 > 앱 콘텐츠 > 개인정보처리방침에 이 페이지의 공개 URL을 등록하세요.
+  · 문의: ikali21@naver.com
+-->
+<style>
+  :root{
+    --navy:#1f232b; --slate:#2e323b; --ink:#2a2f3a; --muted:#5d6472;
+    --orange:#ea580c; --orange-soft:#f26702; --cream:#fbf6ec; --paper:#fffaf0;
+    --line:#eadcc4; --card:#ffffff; --ok:#15803d; --ok-bg:#e8f5ec;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--cream); color:var(--ink);
+    font-family:"Pretendard","Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:16px; line-height:1.75; word-break:keep-all; overflow-wrap:anywhere;
+  }
+  a{color:#c2410c; text-underline-offset:3px}
+  a:hover{color:var(--orange)}
+  .wrap{max-width:920px; margin:0 auto; padding:0 20px}
+  header.hero{
+    background:linear-gradient(135deg,#1b1e25 0%,#2e323b 100%);
+    color:#fff8ec; padding:38px 0 30px; border-bottom:5px solid var(--orange);
+  }
+  header.hero .wrap{display:flex; flex-direction:column; gap:10px}
+  .brand{display:flex; align-items:center; gap:12px; flex-wrap:wrap}
+  .logo{
+    width:46px; height:46px; border-radius:12px; flex:0 0 auto;
+    background:linear-gradient(135deg,#f26702,#ea580c);
+    display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:22px; color:#fff; letter-spacing:-1px;
+    box-shadow:0 4px 14px rgba(234,88,12,.45);
+  }
+  .brand h1{font-size:1.45rem; line-height:1.3; margin:0; letter-spacing:-.02em}
+  .brand .sub{font-size:.9rem; color:#d9cbb4; margin-top:2px}
+  .hero-meta{font-size:.9rem; color:#d9cbb4; line-height:1.8}
+  .hero-meta strong{color:#fff8ec; font-weight:600}
+  .langjump{display:flex; gap:8px; flex-wrap:wrap; margin-top:6px}
+  .langjump a{
+    display:inline-block; padding:6px 14px; border-radius:999px; font-size:.86rem; text-decoration:none;
+    background:rgba(255,255,255,.1); color:#fff8ec; border:1px solid rgba(255,255,255,.28);
+  }
+  .langjump a:hover{background:var(--orange); border-color:var(--orange)}
+  main{padding:26px 0 10px}
+  .summary{
+    background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px 22px 8px;
+    box-shadow:0 6px 22px rgba(31,35,43,.06); margin-bottom:22px;
+  }
+  .summary h2{margin:0 0 12px; font-size:1.08rem; color:var(--navy); letter-spacing:-.02em}
+  .chips{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px; margin-bottom:14px}
+  .chip{
+    display:flex; gap:10px; align-items:flex-start; padding:12px 14px; border-radius:12px;
+    background:var(--paper); border:1px solid var(--line); font-size:.93rem; line-height:1.55;
+  }
+  .chip .ico{font-size:1.05rem; line-height:1.4; flex:0 0 auto}
+  .chip b{display:block; color:var(--navy); font-weight:700; margin-bottom:1px}
+  .chip span{color:var(--muted)}
+  nav.toc{
+    background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 22px;
+    margin-bottom:26px; font-size:.93rem;
+  }
+  nav.toc b{display:block; color:var(--navy); margin-bottom:8px; font-size:.98rem}
+  nav.toc ol{margin:0; padding-left:1.25em; columns:2; column-gap:28px}
+  nav.toc li{break-inside:avoid; margin:2px 0}
+  nav.toc a{text-decoration:none; color:var(--ink)}
+  nav.toc a:hover{color:var(--orange); text-decoration:underline}
+  section.doc{
+    background:var(--card); border:1px solid var(--line); border-radius:18px;
+    padding:22px 24px 6px; margin-bottom:18px; box-shadow:0 4px 16px rgba(31,35,43,.045);
+  }
+  section.doc h2{
+    margin:0 0 12px; font-size:1.14rem; color:var(--navy); letter-spacing:-.02em;
+    padding-bottom:10px; border-bottom:1px dashed var(--line); display:flex; gap:8px; align-items:baseline;
+  }
+  section.doc h2 .num{
+    display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto;
+    min-width:26px; height:26px; padding:0 6px; border-radius:9px;
+    background:var(--orange); color:#fff; font-size:.82rem; font-weight:700; transform:translateY(-1px);
+  }
+  section.doc h3{font-size:1rem; margin:16px 0 6px; color:var(--navy)}
+  p{margin:0 0 12px}
+  ul,ol{margin:0 0 12px; padding-left:1.3em}
+  li{margin:3px 0}
+  .note{
+    background:var(--paper); border-left:4px solid var(--orange); border-radius:0 10px 10px 0;
+    padding:12px 14px; margin:4px 0 14px; font-size:.94rem; color:#3b3f49;
+  }
+  .note b{color:var(--navy)}
+  .okline{
+    display:flex; gap:8px; align-items:flex-start; background:var(--ok-bg); color:#14532d;
+    border-radius:10px; padding:10px 14px; margin:0 0 14px; font-size:.94rem; font-weight:600;
+  }
+  .table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:2px 0 16px; border:1px solid var(--line); border-radius:12px}
+  table{width:100%; border-collapse:collapse; font-size:.93rem; min-width:560px}
+  th,td{padding:10px 12px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line)}
+  th{background:#f7ecd8; color:var(--navy); font-weight:700; white-space:nowrap}
+  tr:last-child td{border-bottom:0}
+  td:first-child{font-weight:600; color:var(--navy); width:34%}
+  code{
+    font-family:"Noto Sans Mono CJK KR",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.86em; background:#f4ecdd; padding:1px 6px; border-radius:6px; color:#4a3418;
+  }
+  .contact{
+    background:linear-gradient(135deg,#1b1e25,#2e323b); color:#fff8ec; border-radius:18px;
+    padding:20px 24px; margin:8px 0 24px;
+  }
+  .contact h2{margin:0 0 6px; font-size:1.05rem; color:#fff8ec; border:0; padding:0}
+  .contact a{color:#ffb37a}
+  .contact p{margin:0; font-size:.95rem; color:#e7dcc8}
+  .divider-en{
+    margin:34px 0 22px; padding:16px 22px; border-radius:16px;
+    background:var(--navy); color:#fff8ec; display:flex; align-items:center; gap:12px; flex-wrap:wrap;
+  }
+  .divider-en h2{margin:0; font-size:1.2rem; letter-spacing:.01em}
+  .divider-en span{font-size:.9rem; color:#d9cbb4}
+  section.doc.en h2 .num{background:#2e323b}
+  footer{
+    margin-top:26px; padding:22px 0 40px; border-top:1px solid var(--line);
+    color:var(--muted); font-size:.86rem; text-align:center; line-height:1.8;
+  }
+  footer .brandline{color:var(--navy); font-weight:700}
+  @media (max-width:640px){
+    body{font-size:15.5px; line-height:1.72}
+    header.hero{padding:28px 0 22px}
+    .brand h1{font-size:1.22rem}
+    section.doc{padding:18px 16px 4px; border-radius:14px}
+    .summary,nav.toc{padding:16px 16px 6px; border-radius:14px}
+    nav.toc ol{columns:1}
+    td:first-child{width:40%}
+    table{min-width:500px; font-size:.88rem}
+    th,td{padding:8px 9px}
+    .contact{padding:18px 16px}
+  }
+  @media print{
+    body{background:#fff; font-size:11pt}
+    header.hero{background:#fff; color:#000; border-bottom:2px solid #000}
+    .brand .sub,.hero-meta,.langjump,.chip span{color:#333}
+    .logo{box-shadow:none}
+    section.doc,nav.toc,.summary{box-shadow:none; break-inside:avoid; border-color:#bbb}
+    .divider-en{background:#fff; color:#000; border:1px solid #000}
+    .divider-en span{color:#333}
+    a{color:#000; text-decoration:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">B</div>
+      <div>
+        <h1>바이크노트 개인정보처리방침</h1>
+        <div class="sub">BikeNote Privacy Policy · 한국어 · English</div>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <strong>시행일</strong> 2026년 12월 18일 &nbsp;·&nbsp; <strong>앱</strong> 바이크노트 (BikeNote) 1.0.0 &nbsp;·&nbsp; <strong>패키지</strong> com.bikenote.app<br>
+      <strong>운영자</strong> 정영훈 (개인 개발자) &nbsp;·&nbsp; <strong>문의</strong> <a href="mailto:ikali21@naver.com">ikali21@naver.com</a>
+    </div>
+    <div class="langjump">
+      <a href="#ko-summary">한국어</a>
+      <a href="#en-summary">English (Privacy Policy)</a>
+      <a href="#contact">문의 · Contact</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============================== 한국어 ============================== -->
+  <div class="summary" id="ko-summary">
+    <h2>한눈에 보기</h2>
+    <div class="chips">
+      <div class="chip"><div class="ico">🔒</div><div><b>수집·서버 전송 없음</b><span>개발자 서버로 보내는 개인정보가 없습니다.</span></div></div>
+      <div class="chip"><div class="ico">📱</div><div><b>저장은 내 기기 안에만</b><span>Room DB · SharedPreferences · 앱 내부 사진 폴더</span></div></div>
+      <div class="chip"><div class="ico">🚫</div><div><b>계정·로그인·광고·분석 도구 없음</b><span>회원가입도, 광고 SDK도 없습니다.</span></div></div>
+      <div class="chip"><div class="ico">☁️</div><div><b>클라우드 백업 꺼짐</b><span>기기 데이터가 Google 드라이브로 백업되지 않습니다.</span></div></div>
+      <div class="chip"><div class="ico">🧹</div><div><b>내가 지우면 바로 삭제</b><span>앱 안 ‘전체 데이터 초기화’ 또는 앱 삭제 시 즉시 삭제</span></div></div>
+      <div class="chip"><div class="ico">📍</div><div><b>위치·연락처 접근 안 함</b><span>GPS·연락처·SMS·통화 기록 권한을 쓰지 않습니다.</span></div></div>
+    </div>
+  </div>
+
+  <nav class="toc" aria-label="목차">
+    <b>목차 (한국어)</b>
+    <ol>
+      <li><a href="#ko-1">총칙 및 적용 범위</a></li>
+      <li><a href="#ko-2">수집·이용하지 않는 정보 (서버 전송 없음)</a></li>
+      <li><a href="#ko-3">기기에 저장되는 정보</a></li>
+      <li><a href="#ko-4">앱 권한과 사용 목적</a></li>
+      <li><a href="#ko-5">외부 앱·서비스 연동</a></li>
+      <li><a href="#ko-6">자유게시판(이용자 생성 콘텐츠) 운영 규칙</a></li>
+      <li><a href="#ko-7">보관 기간 · 파기 · 초기화</a></li>
+      <li><a href="#ko-8">안전성 확보 조치</a></li>
+      <li><a href="#ko-9">제3자 제공 · 위탁 · 포함된 라이브러리</a></li>
+      <li><a href="#ko-10">아동의 개인정보</a></li>
+      <li><a href="#ko-11">방침의 변경</a></li>
+      <li><a href="#ko-12">문의처</a></li>
+    </ol>
+  </nav>
+
+  <section class="doc" id="ko-1">
+    <h2><span class="num">1</span>총칙 및 적용 범위</h2>
+    <p>본 개인정보처리방침은 <strong>바이크노트(BikeNote)</strong>(이하 “앱”)가 이용자의 정보를 어떻게 다루는지 알려 드립니다. 앱은 이륜차(오토바이)의 정비 주기, 주유·세차 기록, 보험·정기검사, 서류함, 지출 통계, 자유게시판 등을 <strong>이용자의 기기 안에서</strong> 관리하도록 돕는 도구입니다.</p>
+    <ul>
+      <li><strong>운영자</strong>: 정영훈 (개인 개발자)</li>
+      <li><strong>앱 이름 / 패키지</strong>: 바이크노트 (BikeNote) / <code>com.bikenote.app</code></li>
+      <li><strong>지원 환경</strong>: Android 8.0(API 26) 이상, 한국어·영어</li>
+      <li><strong>문의</strong>: <a href="mailto:ikali21@naver.com">ikali21@naver.com</a></li>
+    </ul>
+    <p>이 방침은 앱을 설치·이용하는 모든 이용자에게 적용됩니다. 앱을 설치하거나 이용하면 본 방침의 내용에 동의한 것으로 봅니다.</p>
+  </section>
+
+  <section class="doc" id="ko-2">
+    <h2><span class="num">2</span>수집·이용하지 않는 정보 (서버 전송 없음)</h2>
+    <div class="okline">✅ 바이크노트는 개발자 서버를 운영하지 않으며, 어떤 개인정보도 수집하거나 외부로 전송하지 않습니다.</div>
+    <ul>
+      <li><strong>회원가입·로그인이 없습니다.</strong> 이름, 전화번호, 이메일 주소, 주소, 생년월일, IP 주소, 광고 식별자 등 개인을 식별할 수 있는 정보를 수집하지 않습니다.</li>
+      <li><strong>서버 전송이 없습니다.</strong> 정비·주유·세차 기록, 사진, 메모, 보험·정기검사 정보, 서류함 사진, 자유게시판 글은 모두 이용자의 기기 내부에만 저장되며, 개발자·클라우드·광고·분석 서비스로 자동 전송되지 않습니다.</li>
+      <li><strong>분석·광고 도구가 없습니다.</strong> 광고 SDK, 이용 행태 분석 도구, Crashlytics 같은 원격 수집 도구를 포함하지 않았습니다.</li>
+      <li><strong>위치·연락처·SMS·통화 기록에 접근하지 않습니다.</strong> 관련 권한을 요청하지도 않습니다.</li>
+      <li><strong>평문 통신 차단.</strong> 앱은 자체적인 서버 통신 기능이 없으며, 평문(http) 통신도 차단되어 있습니다(<code>usesCleartextTraffic=false</code>). 지도·전화·메일·공유 기능은 이용자가 버튼을 누를 때 기기에 설치된 다른 앱을 여는 방식으로만 동작합니다(<a href="#ko-5">제5항</a>).</li>
+      <li><strong>이용자가 직접 남기는 의견.</strong> 앱 안의 ‘💬 건의 · 문의’에 남긴 글은 <strong>기기에만 저장</strong>되며, 이용자가 ‘📩 메일로 보내기’를 눌러 메일 앱에서 직접 보낼 때에만 개발자(<a href="mailto:ikali21@naver.com">ikali21@naver.com</a>)에게 전달됩니다. 이 경우 메일 주소와 메일 내용은 문의 응대 목적으로만 사용합니다.</li>
+    </ul>
+  </section>
+
+  <section class="doc" id="ko-3">
+    <h2><span class="num">3</span>기기에 저장되는 정보</h2>
+    <p>아래 정보는 이용자가 앱에서 직접 입력하거나 촬영·선택한 내용으로, <strong>모두 이용자 기기의 앱 내부 저장 공간에만</strong> 저장됩니다.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>항목</th><th>내용 및 저장 위치</th></tr></thead>
+        <tbody>
+          <tr><td>바이크 정보 · 주행거리</td><td>차종, 연식, 번호판, 적산거리(ODO) — Room 데이터베이스 <code>motolog.db</code>(<code>bikes</code>) · 앱 내부</td></tr>
+          <tr><td>정비 항목(1~31번)</td><td>항목 이름, 권장 주기(km), 최근 교체 주행거리, 고정 여부 — Room DB(<code>parts</code>) · 앱 내부</td></tr>
+          <tr><td>정비 · 주유 · 세차 기록 및 지출</td><td>날짜, 비용, 주유량(ℓ), 메모 등 — Room DB(<code>logs</code>) · 앱 내부</td></tr>
+          <tr><td>보험 · 정기검사 정보</td><td>보험사, 만기일, 보험료, 검사 예정일 — Room DB · 앱 내부</td></tr>
+          <tr><td>사진</td><td>바이크 사진, 주유 영수증·주유기, 등록증·운전면허증 등 서류함 사진, 정비 항목별 사진(1~31번), 자유게시판 사진 — 앱 내부 저장소 <code>filesDir/photos</code></td></tr>
+          <tr><td>메모 · 배달·리스 수입 · 설정</td><td>메모장, 배달 수입·리스비, 화면 설정, 기능 표시, 언어 설정, 알림 설정·해제 기록, 정비 항목별 사진 목록 — SharedPreferences(앱 내부)</td></tr>
+          <tr><td>자유게시판 기록</td><td>글·댓글·첨부 사진 경로·신고·차단 기록, 내 닉네임과 무작위 작성자 ID — SharedPreferences <code>bikenote_community</code>(앱 내부)</td></tr>
+          <tr><td>건의·문의 기록</td><td>‘건의 · 문의’에 남긴 의견 — SharedPreferences <code>motolog_feedback</code>(앱 내부)</td></tr>
+          <tr><td>서류함 비밀번호</td><td>원문은 저장하지 않고, PIN마다 다른 무작위 salt를 붙여 <strong>PBKDF2-HMAC-SHA256(10만 회 반복)</strong>으로 만든 해시값만 저장</td></tr>
+          <tr><td>정비 이력 리포트</td><td>이용자가 공유할 때만 기기 임시 폴더(<code>cacheDir/reports</code>)에 PNG로 만들어지며, 개인 서류 사진은 포함되지 않음</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><b>기기 밖으로 나가지 않습니다.</b> 앱은 <code>allowBackup=false</code>로 설정되어 있고, 백업 규칙에서도 사진 폴더·데이터베이스·설정을 제외해 <strong>Google 드라이브 등 클라우드로 백업되지 않습니다.</strong> 기기 이전(Android의 기기 간 전송)에서도 서류함 사진은 옮겨지지 않습니다.</div>
+  </section>
+
+  <section class="doc" id="ko-4">
+    <h2><span class="num">4</span>앱 권한과 사용 목적</h2>
+    <p>앱은 기능에 실제로 필요한 권한만 요청하며, 모두 <strong>선택 권한</strong>입니다. 허용하지 않아도 나머지 기능은 그대로 사용할 수 있습니다.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>권한</th><th>사용 목적</th></tr></thead>
+        <tbody>
+          <tr><td>카메라<br><code>CAMERA</code></td><td>바이크 사진, 정비 항목(1~31번) 사진, 주유 영수증·주유기 촬영(글자 인식으로 금액·주유량 자동 입력), 등록증·운전면허증 등 서류함 사진, 자유게시판 사진을 <strong>직접 촬영</strong>할 때만 사용합니다. 촬영한 사진은 기기 안에만 저장됩니다.</td></tr>
+          <tr><td>사진 선택</td><td>앨범에서 사진을 고를 때 Android <strong>시스템 사진 선택기</strong>를 사용합니다. 사진첩 전체에 접근하는 저장소 권한은 요청하지 않습니다.</td></tr>
+          <tr><td>마이크<br><code>RECORD_AUDIO</code></td><td>음성 비서에서 주행거리·정비·주유·세차를 말로 기록할 때 사용합니다. ‘음성 비서’ 버튼을 누르면 안드로이드 기본 음성인식(<code>RecognizerIntent</code>)이 열려 말한 내용이 글자로 바뀌고, 앱은 그 글자에서 기록 내용만 정리해 기기에 저장합니다. <strong>음성 원본은 앱이 저장하지 않습니다.</strong> 음성 인식은 기기에 설치된 안드로이드 음성 인식 서비스가 처리하므로 그 처리 방식은 기기·계정 설정에 따릅니다.</td></tr>
+          <tr><td>생체인증<br><code>USE_BIOMETRIC</code></td><td>보안 서류함을 지문·얼굴로 잠금 해제할 때 사용합니다. 인증은 안드로이드 <code>BiometricPrompt</code>가 처리하며, 앱은 지문·얼굴 정보에 접근하거나 저장하지 않습니다.</td></tr>
+          <tr><td>알림<br><code>POST_NOTIFICATIONS</code></td><td>정비 주기 임박·초과, 보험 만기(D-30), 정기검사(D-31), 정기 주행거리 확인 알림을 보내기 위해 사용합니다(Android 13 이상). 알림은 기기 안에서 예약(<code>WorkManager</code>)되어 <strong>로컬 알림</strong>으로만 표시됩니다.</td></tr>
+          <tr><td>전화 연결</td><td>긴급출동·보험사 사고접수 번호를 누르면 전화 앱(<code>tel:</code>)을 열어 바로 걸 수 있게 합니다. 앱이 통화 기록이나 연락처에 접근하지 않으며, 실제 통화는 이용자가 누를 때 전화 앱에서 이루어집니다.</td></tr>
+          <tr><td>인터넷<br><code>INTERNET</code></td><td>앱 자체에는 서버 통신 코드가 없습니다. 다만 알림 예약(<code>WorkManager</code>)과 기기 내 문자 인식(<code>ML Kit</code>) 라이브러리가 안드로이드 매니페스트에 자동으로 합치는 <code>INTERNET</code> 권한이 최종 앱에 선언될 수 있으며, 앱은 이 권한으로 <strong>어떤 데이터도 전송하지 않습니다.</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>다음 권한은 요청하지 않습니다: 위치(GPS), 연락처, SMS, 통화 기록, 마이크 상시 접근, 외부 저장소 전체 접근.</p>
+  </section>
+
+  <section class="doc" id="ko-5">
+    <h2><span class="num">5</span>외부 앱·서비스 연동</h2>
+    <p>아래 기능은 이용자가 버튼을 눌렀을 때 <strong>기기에 설치된 다른 앱</strong>을 연동하는 방식이며, 앱이 정보를 대신 전송하지 않습니다. 연동된 외부 앱·서비스에는 각각의 개인정보처리방침이 적용됩니다.</p>
+    <h3>① 지도 (네이버 지도 · 카카오맵 · 구글 지도)</h3>
+    <p>‘내 주변 정비 · 부품 · 주유소’, ‘주변 셀프세차장’의 지도 버튼을 누르면 <strong>검색어(예: 오토바이 센터, 바이크 부품센터, 주유소, 셀프세차장)</strong>만 담은 주소(<code>https</code>)로 해당 지도 앱이나 브라우저를 엽니다. <strong>앱은 이용자의 위치(GPS)를 수집하거나 지도 서비스에 전달하지 않습니다.</strong> 지도 앱이 ‘현재 위치 기준’ 검색을 위해 위치를 사용하는 것은 그 지도 앱의 권한과 방침에 따릅니다.</p>
+    <h3>② 전화 (보험사 사고접수 · 긴급출동 ARS)</h3>
+    <p>보험사 10곳의 24시간 사고접수·긴급출동 대표번호와 ARS 안내(사고접수·고장출동 번호)는 앱에 내장된 안내 정보이며, ‘📞 전화’를 누르면 <code>tel:</code>로 전화 앱을 엽니다. 통화 내용은 앱이 알 수 없습니다.</p>
+    <h3>③ 메일 (건의 · 문의)</h3>
+    <p>‘📩 메일로 보내기’를 누르면 이용자의 메일 앱을 열어 받는 사람 <a href="mailto:ikali21@naver.com">ikali21@naver.com</a>을 미리 채워 줍니다. <strong>실제 발송은 이용자가 메일 앱에서 직접</strong> 하며, 보내신 메일은 문의 응대 목적으로만 사용합니다.</p>
+    <h3>④ 공유 (정비 이력 리포트)</h3>
+    <p>정비 이력 리포트 PNG를 공유할 때 안드로이드 공유 시트를 거쳐 <strong>이용자가 고른 앱</strong>으로만 전달됩니다. 리포트에는 개인 서류(등록증·운전면허증 등) 사진이 포함되지 않습니다.</p>
+  </section>
+
+  <section class="doc" id="ko-6">
+    <h2><span class="num">6</span>자유게시판(이용자 생성 콘텐츠) 운영 규칙</h2>
+    <div class="note"><b>현재 버전 안내.</b> 자유게시판은 <strong>이용자 기기에만 저장되는 오프라인 게시판</strong>이며, 글·댓글·사진을 서버로 전송하지 않습니다(같은 기기에서만 보입니다). 앞으로 온라인 게시판 기능이 추가될 때에는 <strong>미리 본 방침을 개정하고 앱 안에서 알린 뒤 동의를 받습니다.</strong></div>
+    <h3>게시할 수 없는 내용</h3>
+    <ul>
+      <li>타인의 번호판·얼굴·연락처 등 <strong>개인정보가 담긴 사진·글</strong> (번호판·얼굴 등은 앱의 모자이크 도구로 가린 뒤 올려 주세요)</li>
+      <li>타인을 비방하거나 모욕하는 글, 욕설·혐오 표현, 허위 사실</li>
+      <li>불법·위험 행위를 조장하거나 불법 정보를 유포하는 내용</li>
+      <li>광고·스팸, 다른 이용자를 방해하는 글</li>
+      <li>그 밖에 부적절한 내용</li>
+    </ul>
+    <h3>이용 규칙과 운영 조치</h3>
+    <ul>
+      <li><strong>작성 전 동의</strong>: 글을 쓰기 전에 법적 책임 경고를 확인하고 동의해야 작성할 수 있습니다. 작성한 글과 사진에 대한 <strong>법적 책임은 작성자 본인</strong>에게 있습니다.</li>
+      <li><strong>신고</strong>: 게시물을 신고할 수 있으며, 신고 사유는 ‘타인의 번호판·연락처 등 개인정보 노출’, ‘허위 비방·욕설·혐오 표현’, ‘불법·위험 행위 조장’, ‘광고·스팸’, ‘기타 부적절한 게시물’의 5가지입니다.</li>
+      <li><strong>차단</strong>: 특정 작성자를 차단하면 그 작성자의 글을 숨기고 보지 않을 수 있으며, 언제든 해제할 수 있습니다.</li>
+      <li><strong>삭제</strong>: 본인이 작성한 글·댓글은 직접 삭제할 수 있고, 운영자(개발자)는 규칙을 위반한 게시물을 게시자의 동의 없이 삭제할 수 있습니다.</li>
+      <li><strong>운영 기준</strong>: 위반 게시물은 확인 후 삭제 또는 접근 차단 조치하며, 반복적인 위반은 이용을 제한할 수 있습니다. 조치에 대한 문의·이의 제기는 <a href="mailto:ikali21@naver.com">ikali21@naver.com</a>으로 받습니다.</li>
+    </ul>
+    <h3>게시판 데이터의 저장과 삭제</h3>
+    <p>게시판의 글·댓글·사진·신고·차단 기록은 SharedPreferences <code>bikenote_community</code>와 앱 내부 사진 폴더에만 저장됩니다. 앱 안에서 글·댓글을 지우거나, ‘전체 데이터 초기화’를 하거나, 앱을 삭제하면 함께 삭제됩니다.</p>
+  </section>
+
+  <section class="doc" id="ko-7">
+    <h2><span class="num">7</span>보관 기간 · 파기 · 초기화</h2>
+    <ul>
+      <li><strong>보관 기간</strong>: 이용자가 앱에서 직접 삭제할 때까지 <strong>이용자의 기기에만</strong> 보관됩니다. 개발자는 사본을 보관하지 않습니다(서버 없음).</li>
+      <li><strong>개별 삭제</strong>: 각 기록·사진·게시물의 삭제 버튼으로 바로 지울 수 있습니다.</li>
+      <li><strong>전체 초기화</strong>: ‘⚠️ 전체 데이터 0부터 초기화’(2단계 확인)를 실행하면 바이크 정보와 주행거리(0 km), 정비·주유·세차 기록과 사진, 정비 항목(1~31번)별 사진, 보험·정기검사 정보, 등록증·운전면허증 사진과 서류함 비밀번호가 <strong>기기에서 즉시 삭제</strong>됩니다.</li>
+      <li><strong>앱 삭제</strong>: 앱을 삭제하면 기기 안의 모든 기록과 사진이 함께 삭제됩니다.</li>
+      <li><strong>복구 안내</strong>: 서버·클라우드 백업이 없으므로 한 번 삭제한 데이터는 복구할 수 없습니다.</li>
+    </ul>
+  </section>
+
+  <section class="doc" id="ko-8">
+    <h2><span class="num">8</span>안전성 확보 조치</h2>
+    <ul>
+      <li>모든 데이터를 앱 내부 저장 영역(MODE_PRIVATE)에만 저장합니다.</li>
+      <li>클라우드 백업을 끄고(<code>allowBackup=false</code>), 백업 규칙에서 사진·데이터베이스·설정을 제외했습니다. 기기 이전 시에도 서류함 사진은 옮겨지지 않습니다.</li>
+      <li>서류함 비밀번호는 원문을 저장하지 않고 <strong>PBKDF2-HMAC-SHA256(10만 회 반복, PIN마다 다른 salt)</strong> 해시만 저장합니다.</li>
+      <li>서류함은 지문·얼굴 인증(<code>BiometricPrompt</code>)으로도 잠글 수 있습니다.</li>
+      <li>평문(http) 통신을 차단하고(<code>usesCleartextTraffic=false</code>), 화면에 노출되는 컴포넌트는 런처의 메인 화면 하나뿐입니다(파일 공유용 <code>FileProvider</code> 등은 외부에 공개되지 않음).</li>
+      <li>주유 영수증 글자 인식(OCR)은 기기에 포함된 <strong>Google ML Kit</strong> 모델로 기기 안에서만 처리하며, 사진을 외부로 올리지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section class="doc" id="ko-9">
+    <h2><span class="num">9</span>제3자 제공 · 위탁 · 포함된 라이브러리</h2>
+    <ul>
+      <li>개발자는 이용자의 개인정보를 판매·대여·제공하지 않으며, 처리 업무를 외부에 위탁하지 않습니다.</li>
+      <li>앱은 다음 오픈소스·구글 라이브러리를 포함합니다: Android Jetpack(Compose, Room, WorkManager, CameraX, Biometric), Google ML Kit 문자 인식(한국어·라틴).</li>
+      <li>이 라이브러리는 앱 기능을 기기 안에서 처리하는 용도로만 쓰이며, 앱에 저장된 기록·사진을 외부로 전송하지 않습니다. 다만 Google ML Kit는 라이브러리 개선을 위한 <strong>익명 사용 통계</strong>를 Google이 수집할 수 있습니다(Google 개인정보처리방침 적용, 이용자를 식별하는 정보나 앱의 기록·사진은 포함되지 않음).</li>
+      <li>법령에 따른 수사기관의 적법한 요청이 있는 경우를 제외하고는 어떤 정보도 제공하지 않으며, 애초에 개발자가 보유한 이용자 정보가 없습니다.</li>
+    </ul>
+  </section>
+
+  <section class="doc" id="ko-10">
+    <h2><span class="num">10</span>아동의 개인정보</h2>
+    <p>앱은 이륜차를 관리하는 일반 이용자를 위한 도구로, 만 14세 미만 아동을 대상으로 하지 않으며 아동의 개인정보를 수집하지 않습니다.</p>
+  </section>
+
+  <section class="doc" id="ko-11">
+    <h2><span class="num">11</span>방침의 변경</h2>
+    <p>법령이나 앱 기능의 변경에 따라 본 방침을 개정할 수 있습니다. 개정 시 시행일과 변경 내용을 이 페이지에 게시하며, 이용자에게 중요한 변경은 앱 업데이트 안내 등으로 알립니다.</p>
+    <ul>
+      <li>최초 제정 · 시행일: 2026년 12월 18일</li>
+      <li>현재 시행일: 2026년 12월 18일</li>
+    </ul>
+  </section>
+
+  <section class="doc" id="ko-12">
+    <h2><span class="num">12</span>문의처</h2>
+    <p>본 방침이나 개인정보 처리에 관한 문의·건의·불편 신고는 아래로 연락해 주세요.</p>
+    <ul>
+      <li><strong>운영자</strong>: 정영훈 (바이크노트 개발자)</li>
+      <li><strong>이메일</strong>: <a href="mailto:ikali21@naver.com">ikali21@naver.com</a></li>
+    </ul>
+  </section>
+
+  <!-- ============================== English ============================== -->
+  <div class="divider-en" id="en-summary">
+    <h2>Privacy Policy (English)</h2>
+    <span>바이크노트 (BikeNote) · Effective December 18, 2026</span>
+  </div>
+
+  <div class="summary">
+    <h2>At a glance</h2>
+    <div class="chips">
+      <div class="chip"><div class="ico">🔒</div><div><b>No collection, no uploads</b><span>We run no server and receive none of your data.</span></div></div>
+      <div class="chip"><div class="ico">📱</div><div><b>Stored on your device only</b><span>Room DB · SharedPreferences · app-private photos folder</span></div></div>
+      <div class="chip"><div class="ico">🚫</div><div><b>No account, ads or analytics</b><span>No sign-up, no ad SDK, no tracking.</span></div></div>
+      <div class="chip"><div class="ico">☁️</div><div><b>Cloud backup disabled</b><span>Your data is not backed up to Google Drive.</span></div></div>
+      <div class="chip"><div class="ico">🧹</div><div><b>Delete anytime</b><span>“Reset all data” in the app, or uninstall — deleted immediately.</span></div></div>
+      <div class="chip"><div class="ico">📍</div><div><b>No location or contacts access</b><span>No GPS, contacts, SMS or call-log permissions.</span></div></div>
+    </div>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <b>Contents (English)</b>
+    <ol>
+      <li><a href="#en-1">Scope</a></li>
+      <li><a href="#en-2">What we do NOT collect</a></li>
+      <li><a href="#en-3">Information stored on your device</a></li>
+      <li><a href="#en-4">App permissions</a></li>
+      <li><a href="#en-5">Links to other apps</a></li>
+      <li><a href="#en-6">Community board (user-generated content)</a></li>
+      <li><a href="#en-7">Retention, deletion and reset</a></li>
+      <li><a href="#en-8">Security</a></li>
+      <li><a href="#en-9">No sharing; libraries included</a></li>
+      <li><a href="#en-10">Children</a></li>
+      <li><a href="#en-11">Changes</a></li>
+      <li><a href="#en-12">Contact</a></li>
+    </ol>
+  </nav>
+
+  <section class="doc en" id="en-1">
+    <h2><span class="num">1</span>Scope</h2>
+    <p>This Privacy Policy explains how <strong>BikeNote (바이크노트)</strong> (“the app”) handles your information. The app helps you manage a motorcycle — maintenance intervals, fuel and wash logs, insurance and inspection dates, a secure document vault, spending statistics and a community board — <strong>entirely on your device</strong>.</p>
+    <ul>
+      <li><strong>Operator</strong>: Jeong Yeonghun (individual developer)</li>
+      <li><strong>App / package</strong>: 바이크노트 (BikeNote) / <code>com.bikenote.app</code></li>
+      <li><strong>Requirements</strong>: Android 8.0 (API 26) or later; Korean and English</li>
+      <li><strong>Contact</strong>: <a href="mailto:ikali21@naver.com">ikali21@naver.com</a></li>
+    </ul>
+    <p>By installing or using the app, you agree to this policy.</p>
+  </section>
+
+  <section class="doc en" id="en-2">
+    <h2><span class="num">2</span>What we do NOT collect</h2>
+    <div class="okline">✅ BikeNote operates no server and collects or transmits no personal information.</div>
+    <ul>
+      <li><strong>No account or sign-in.</strong> We do not collect names, phone numbers, email addresses, postal addresses, dates of birth, IP addresses, advertising IDs or any other identifying information.</li>
+      <li><strong>No uploads.</strong> Maintenance, fuel and wash logs, photos, memos, insurance and inspection details, vault documents and community posts stay in your device's private storage and are never sent to the developer, a cloud service, advertisers or analytics providers.</li>
+      <li><strong>No tracking or advertising SDKs.</strong> The app includes no ad SDK, usage analytics or remote crash reporting tool.</li>
+      <li><strong>No location, contacts, SMS or call-log access.</strong> The app does not request these permissions.</li>
+      <li><strong>No cleartext traffic.</strong> The app has no server communication of its own and blocks cleartext HTTP (<code>usesCleartextTraffic=false</code>). Map, phone, email and share features only open other apps installed on your device when you tap a button (see section 5).</li>
+      <li><strong>Feedback you choose to send.</strong> Messages written in “💬 Feedback &amp; Inquiries” are stored <strong>only on your device</strong>. They reach the developer (<a href="mailto:ikali21@naver.com">ikali21@naver.com</a>) only if you tap “📩 Send by email” and send them yourself from your email app. In that case your email address and message are used solely to respond to your inquiry.</li>
+    </ul>
+  </section>
+
+  <section class="doc en" id="en-3">
+    <h2><span class="num">3</span>Information stored on your device</h2>
+    <p>The following information is entered, photographed or selected by you and is stored <strong>only in the app's private storage on your device</strong>.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Item</th><th>Content and location</th></tr></thead>
+        <tbody>
+          <tr><td>Bike profile &amp; odometer</td><td>Model, year, licence plate, odometer (ODO) — Room database <code>motolog.db</code> (<code>bikes</code>), app-private</td></tr>
+          <tr><td>Maintenance items (No. 1–31)</td><td>Item name, interval (km), last replaced odometer, pinned flag — Room DB (<code>parts</code>), app-private</td></tr>
+          <tr><td>Service, fuel, wash logs &amp; spending</td><td>Date, cost, litres, memo, etc. — Room DB (<code>logs</code>), app-private</td></tr>
+          <tr><td>Insurance &amp; inspection info</td><td>Insurer, expiry date, premium, inspection date — Room DB, app-private</td></tr>
+          <tr><td>Photos</td><td>Bike photo, fuel receipt/pump, registration and driving licence (vault), per-item maintenance photos (No. 1–31), community photos — app-private storage <code>filesDir/photos</code></td></tr>
+          <tr><td>Memos, delivery income, settings</td><td>Memo pad, delivery income and lease cost, theme, feature toggles, language, reminder settings and dismissed alerts, per-item photo list — SharedPreferences, app-private</td></tr>
+          <tr><td>Community records</td><td>Posts, comments, photo paths, reports, blocks, nickname and random author ID — SharedPreferences <code>bikenote_community</code>, app-private</td></tr>
+          <tr><td>Feedback entries</td><td>Messages saved in “Feedback &amp; Inquiries” — SharedPreferences <code>motolog_feedback</code>, app-private</td></tr>
+          <tr><td>Vault PIN</td><td>Never stored in plain text; only a hash made with <strong>PBKDF2-HMAC-SHA256 (100,000 iterations) with a random per-PIN salt</strong></td></tr>
+          <tr><td>Service-history report</td><td>Generated as a PNG in the app's temporary folder (<code>cacheDir/reports</code>) only when you share it; contains no personal documents</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><b>Nothing leaves the device.</b> The app sets <code>allowBackup=false</code> and excludes photos, databases and settings in its backup rules, so data is <strong>not backed up to Google Drive</strong>. Vault photos are also excluded from device-to-device transfer.</div>
+  </section>
+
+  <section class="doc en" id="en-4">
+    <h2><span class="num">4</span>App permissions</h2>
+    <p>The app requests only the permissions its features actually need. All are <strong>optional</strong>; if you decline, the rest of the app keeps working.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td>Camera<br><code>CAMERA</code></td><td>Used only when you <strong>take a photo</strong>: bike photo, maintenance item photos (No. 1–31), fuel receipt/pump (text recognition to fill in amount and litres), vault documents such as registration and driving licence, and community photos. Photos stay on your device.</td></tr>
+          <tr><td>Photo selection</td><td>Choosing from the gallery uses Android's <strong>system photo picker</strong>. The app does not request broad storage access.</td></tr>
+          <tr><td>Microphone<br><code>RECORD_AUDIO</code></td><td>Voice assistant (odometer, service, fuel, wash by voice). Tapping “Voice” opens Android's built-in speech recognition (<code>RecognizerIntent</code>); the app receives text and stores only the parsed record. <strong>The raw audio is not stored by the app.</strong> Speech recognition is handled by the Android speech-recognition service installed on your device, under its own settings and policy.</td></tr>
+          <tr><td>Biometrics<br><code>USE_BIOMETRIC</code></td><td>Unlocking the secure vault with fingerprint or face. Authentication is handled by Android's <code>BiometricPrompt</code>; the app never accesses or stores biometric data.</td></tr>
+          <tr><td>Notifications<br><code>POST_NOTIFICATIONS</code></td><td>Maintenance due/exceeded, insurance expiry (D-30), inspection (D-31) and monthly odometer check reminders (Android 13+). Reminders are scheduled on the device with <code>WorkManager</code> and shown as <strong>local notifications</strong> only.</td></tr>
+          <tr><td>Phone calls</td><td>Tapping an insurer's 24-hour claims/roadside-assistance number opens the dialer (<code>tel:</code>). The app cannot access call logs or contacts; the call is placed by you in the phone app.</td></tr>
+          <tr><td>Internet<br><code>INTERNET</code></td><td>The app has no server code of its own. The <code>INTERNET</code> permission may still appear in the final manifest because <code>WorkManager</code> and on-device <code>ML Kit</code> libraries merge it automatically; the app does <strong>not</strong> transmit any data with it.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Not requested: location (GPS), contacts, SMS, call logs, background microphone, full external-storage access.</p>
+  </section>
+
+  <section class="doc en" id="en-5">
+    <h2><span class="num">5</span>Links to other apps</h2>
+    <p>These features open <strong>other apps installed on your device</strong> when you tap a button. The app does not transmit your information for them. Each external app or service applies its own privacy policy.</p>
+    <h3>① Maps (Naver Map · KakaoMap · Google Maps)</h3>
+    <p>Map buttons in “Nearby repair · parts · fuel” and “Nearby self car wash” open the map app or a browser with a URL (<code>https</code>) that contains <strong>only a search keyword</strong> (e.g. motorcycle repair shop, bike parts centre, fuel station, self car wash). <strong>The app does not collect your location (GPS) or pass it to the map service.</strong> A map app using your location for “near me” results is governed by that app's own permissions and policy.</p>
+    <h3>② Phone (insurer claims &amp; roadside assistance ARS)</h3>
+    <p>Phone numbers and ARS menus for 10 insurers' 24-hour claims and roadside assistance are built-in reference information. Tapping “Call” opens the dialer with <code>tel:</code>. The app cannot know the content of your call.</p>
+    <h3>③ Email (feedback)</h3>
+    <p>“📩 Send by email” opens your email app with <a href="mailto:ikali21@naver.com">ikali21@naver.com</a> pre-filled. <strong>You send the message yourself</strong>; anything you send is used only to respond to your inquiry.</p>
+    <h3>④ Sharing (service-history report)</h3>
+    <p>The report PNG is passed through Android's share sheet only to the app you pick. The report contains no personal documents (registration, licence, etc.).</p>
+  </section>
+
+  <section class="doc en" id="en-6">
+    <h2><span class="num">6</span>Community board (user-generated content)</h2>
+    <div class="note"><b>Current version.</b> The community board is an <strong>offline board stored only on your device</strong>. Posts, comments and photos are not sent to a server (they are visible only on that device). If an online board is added in a future version, we will <strong>revise this policy, notify you in the app and obtain your consent before any data is transmitted.</strong></div>
+    <h3>Prohibited content</h3>
+    <ul>
+      <li>Photos or text containing <strong>others' personal information</strong> such as licence plates, faces or contact details (mosaic plate/face with the app's mosaic tool before posting)</li>
+      <li>Defamation, insults, hate speech or false statements about others</li>
+      <li>Promoting illegal or dangerous acts, or distributing illegal content</li>
+      <li>Advertising, spam or disruptive content</li>
+      <li>Any other inappropriate content</li>
+    </ul>
+    <h3>Rules and moderation</h3>
+    <ul>
+      <li><strong>Consent before posting</strong>: you must read and accept a legal-responsibility warning before writing. <strong>You are legally responsible</strong> for what you post.</li>
+      <li><strong>Report</strong>: posts can be reported for five reasons — exposing others' personal information, defamation/abuse/hate, promoting illegal or dangerous acts, ads/spam, or other inappropriate content.</li>
+      <li><strong>Block</strong>: blocking an author hides their posts from you; you can unblock at any time.</li>
+      <li><strong>Delete</strong>: you can delete your own posts and comments; the operator (developer) may remove content that violates these rules without the author's consent.</li>
+      <li><strong>Enforcement</strong>: reported content is reviewed and removed or restricted as appropriate; repeated violations may lead to restricted use. Questions or appeals: <a href="mailto:ikali21@naver.com">ikali21@naver.com</a>.</li>
+    </ul>
+    <h3>Storage and deletion</h3>
+    <p>Board posts, comments, photos, reports and blocks are stored only in SharedPreferences <code>bikenote_community</code> and the app-private photos folder. They are deleted when you delete them in the app, run “Reset all data”, or uninstall the app.</p>
+  </section>
+
+  <section class="doc en" id="en-7">
+    <h2><span class="num">7</span>Retention, deletion and reset</h2>
+    <ul>
+      <li><strong>Retention</strong>: data stays <strong>on your device only</strong> until you delete it. The developer keeps no copy (there is no server).</li>
+      <li><strong>Individual deletion</strong>: each record, photo and post has a delete button.</li>
+      <li><strong>Reset all data</strong>: “⚠️ Reset all data” (two-step confirmation) immediately deletes your bike profile and odometer (0 km), service, fuel and wash logs and photos, per-item photos (No. 1–31), insurance and inspection info, registration/licence photos and the vault PIN.</li>
+      <li><strong>Uninstall</strong>: uninstalling the app deletes all records and photos stored by it.</li>
+      <li><strong>No recovery</strong>: because there is no server or cloud backup, deleted data cannot be restored.</li>
+    </ul>
+  </section>
+
+  <section class="doc en" id="en-8">
+    <h2><span class="num">8</span>Security</h2>
+    <ul>
+      <li>All data is kept in app-private storage (MODE_PRIVATE).</li>
+      <li>Cloud backup is disabled (<code>allowBackup=false</code>) and backup rules exclude photos, databases and settings. Vault photos are excluded from device-to-device transfer as well.</li>
+      <li>The vault PIN is never stored in plain text — only a <strong>PBKDF2-HMAC-SHA256 (100,000 iterations, random per-PIN salt)</strong> hash is kept.</li>
+      <li>The vault can also be locked with fingerprint or face (<code>BiometricPrompt</code>).</li>
+      <li>Cleartext HTTP is blocked (<code>usesCleartextTraffic=false</code>), and the only exported screen is the launcher main activity (the file-sharing <code>FileProvider</code> is not exported).</li>
+      <li>Receipt text recognition (OCR) runs entirely on-device with the bundled <strong>Google ML Kit</strong> model; photos are not uploaded.</li>
+    </ul>
+  </section>
+
+  <section class="doc en" id="en-9">
+    <h2><span class="num">9</span>No sharing; libraries included</h2>
+    <ul>
+      <li>We do not sell, rent or share your personal information, and we do not outsource processing.</li>
+      <li>The app includes the following open-source / Google libraries: Android Jetpack (Compose, Room, WorkManager, CameraX, Biometric) and Google ML Kit Text Recognition (Korean and Latin).</li>
+      <li>These libraries only process data on your device and do not send your records or photos anywhere. Note that Google ML Kit may collect <strong>anonymous usage statistics</strong> for library improvement under Google's Privacy Policy (no identifying information, app records or photos are included).</li>
+      <li>We disclose nothing except where legally required by a lawful request from an authority — and in any case the developer holds no user data to disclose.</li>
+    </ul>
+  </section>
+
+  <section class="doc en" id="en-10">
+    <h2><span class="num">10</span>Children</h2>
+    <p>The app is a tool for riders managing a motorcycle. It is not directed to children under 14 and does not collect children's personal information.</p>
+  </section>
+
+  <section class="doc en" id="en-11">
+    <h2><span class="num">11</span>Changes</h2>
+    <p>We may update this policy as laws or app features change. The effective date and changes will be posted on this page, and material changes will be announced through app update notes.</p>
+    <ul>
+      <li>First effective: December 18, 2026</li>
+      <li>Current effective date: December 18, 2026</li>
+    </ul>
+  </section>
+
+  <section class="doc en" id="en-12">
+    <h2><span class="num">12</span>Contact</h2>
+    <p>For questions, requests or complaints about this policy or our handling of information, please contact:</p>
+    <ul>
+      <li><strong>Operator</strong>: Jeong Yeonghun (developer of BikeNote)</li>
+      <li><strong>Email</strong>: <a href="mailto:ikali21@naver.com">ikali21@naver.com</a></li>
+    </ul>
+  </section>
+
+  <div class="contact" id="contact">
+    <h2>문의 · Contact</h2>
+    <p>바이크노트 (BikeNote) 운영자 정영훈 · <a href="mailto:ikali21@naver.com">ikali21@naver.com</a><br>
+    시행일 · Effective date: 2026-12-18</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brandline">바이크노트 (BikeNote)</div>
+    개인정보처리방침 · Privacy Policy · 시행일 2026-12-18<br>
+    이 페이지는 외부 스크립트·폰트 없이 혼자 동작하는 단일 HTML 파일입니다.
+  </div>
+</footer>
+
+</body>
+</html>
